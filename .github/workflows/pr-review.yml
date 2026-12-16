@@ -1,0 +1,9 @@
+name: pr-review
+on:
+  pull_request_review:
+    types: [submitted]
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo review_ok
