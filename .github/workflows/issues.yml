@@ -1,0 +1,9 @@
+name: issues
+on:
+  issues:
+    types: [opened]
+jobs:
+  i:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo issue_ok
